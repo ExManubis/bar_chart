@@ -15,7 +15,7 @@ function dataConstruct(arrayLength) {
   appendData(customerData[arrayLength - 1]);
 }
 
-function mathRandom() {
+function dataInsert() {
   let arrayLength = customerData.length;
   if (arrayLength == 20) {
     customerData.shift();
@@ -27,4 +27,4 @@ function mathRandom() {
   }
 }
 
-setInterval(mathRandom, 1000);
+setInterval(dataInsert, 1000);
