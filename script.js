@@ -27,4 +27,4 @@ function mathRandom() {
   }
 }
 
-setInterval(mathRandom, 5000);
+setInterval(mathRandom, 1000);
