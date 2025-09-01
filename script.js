@@ -11,7 +11,6 @@ function appendData(data) {
 function dataConstruct(arrayLength) {
   customerData.push(Math.floor(Math.random() * 100));
   arrayLength = customerData.length;
-  console.log(arrayLength);
   appendData(customerData[arrayLength - 1]);
 }
 
